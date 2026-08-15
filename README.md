@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🧘 Smart Posture Correction & Screen-Time Monitoring System
 
 AI-powered real-time posture analysis and screen-time monitoring application using Python, OpenCV, and MediaPipe.
@@ -560,4 +560,3 @@ For issues or questions:
 =======
 # Smart-Posture-Correction-Screen-Time-Monitoring-System
 Developed an AI-powered web-based application using Python, OpenCV, and MediaPipe for real-time posture analysis and screen-time monitoring - Implemented computer vision techniques (face detection and pose estimation) to identify improper posture and track active user presence
->>>>>>> b9e67143ed1019f795b9d8fe36cf4535e10c819f
